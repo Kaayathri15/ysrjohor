@@ -1,0 +1,20 @@
+User-agent: *
+
+Disallow: /admin/
+Disallow: /donor/
+
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+
+Disallow: /payment/
+Disallow: /api/
+
+Disallow: /test-vuexy
+
+Allow: /assets/
+Allow: /build/
+
+
+Sitemap: https://www.google.com/search?q=https://ysrjohor.org.my/sitemap.xml

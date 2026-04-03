@@ -1,0 +1,83 @@
+{
+  "menu": [
+    {
+      "name": "Dashboard",
+      "icon": "menu-icon icon-base ti tabler-smart-home",
+      "url": "/admin/dashboard",
+      "slug": "admin.dashboard"
+    },
+    {
+      "menuHeader": "Foundation Management"
+    },
+    {
+      "name": "Campaigns",
+      "icon": "menu-icon icon-base ti tabler-target",
+      "url": "/admin/campaigns",
+      "slug": "admin.campaigns.index"
+    },
+    {
+      "name": "Donations",
+      "icon": "menu-icon icon-base ti tabler-heart",
+      "url": "/admin/donations",
+      "slug": "admin.donations.index"
+    },
+    {
+      "name": "Recurring Donations",
+      "icon": "menu-icon icon-base ti tabler-repeat",
+      "url": "/admin/recurring-donations",
+      "slug": "admin.recurring-donations.index"
+    },
+    {
+      "name": "Donors",
+      "icon": "menu-icon icon-base ti tabler-user-heart",
+      "url": "/admin/donors",
+      "slug": "admin.donors.index"
+    },
+    {
+      "name": " Volunteers",
+      "icon": "menu-icon icon-base ti tabler-users",
+      "slug": "admin.volunteers",
+      "url": "admin/volunteers"
+    },
+ {
+      "name": " Partners",
+      "icon": "menu-icon icon-base ti tabler-users",
+      "slug": "admin.partners",
+      "url": "admin/partners"
+    },
+    {
+      "name": "Static Pages",
+      "icon": "menu-icon icon-base ti tabler-notes",
+      "url": "/admin/pages",
+      "slug": "admin.pages.index"
+    },
+    {
+      "name": "Payment Methods",
+      "icon": "menu-icon icon-base ti tabler-credit-card",
+      "url": "/admin/payment-methods",
+      "slug": "admin.payment-methods.index"
+    },
+    {
+      "menuHeader": "System"
+    },
+    {
+      "name": "Profile",
+      "icon": "menu-icon icon-base ti tabler-user",
+      "url": "/profile",
+      "slug": "profile"
+    },
+    {
+      "name": "Settings",
+      "icon": "menu-icon icon-base ti tabler-settings",
+      "url": "/admin/settings",
+      "slug": "admin.settings"
+    },
+    {
+      "name": "Logout",
+      "icon": "menu-icon icon-base ti tabler-logout",
+      "url": "javascript:void(0);",
+      "slug": "logout",
+      "onclick": "event.preventDefault(); document.getElementById('logout-form').submit();"
+    }
+  ]
+}

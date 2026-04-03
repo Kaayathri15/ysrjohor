@@ -1,0 +1,63 @@
+{
+  "menu": [
+    {
+      "name": "Dashboard",
+      "icon": "menu-icon icon-base ti tabler-dashboard",
+      "url": "/donor/dashboard",
+      "slug": "donor.dashboard"
+    },
+    {
+      "menuHeader": "My Account"
+    },
+    {
+      "name": "My Profile",
+      "icon": "menu-icon icon-base ti tabler-user",
+      "url": "/donor/profile",
+      "slug": "donor.profile.show"
+    },
+    {
+      "name": "My Donations",
+      "icon": "menu-icon icon-base ti tabler-credit-card",
+      "url": "/donor/donations",
+      "slug": "donor.donations.index"
+    },
+    {
+      "name": "My Subscriptions",
+      "icon": "menu-icon icon-base ti tabler-repeat",
+      "url": "/donor/recurring-donations",
+      "slug": "donor.recurring-donations.index"
+    },
+    {
+      "menuHeader": "Reports & Settings"
+    },
+    {
+      "name": "Reports",
+      "icon": "menu-icon icon-base ti tabler-chart-bar",
+      "url": "/donor/reports",
+      "slug": "donor.reports.index"
+    },
+    {
+      "name": "Settings",
+      "icon": "menu-icon icon-base ti tabler-settings",
+      "url": "/donor/settings",
+      "slug": "donor.settings.index"
+    },
+    {
+      "menuHeader": "Quick Actions"
+    },
+    {
+      "name": "Make Donation",
+      "icon": "menu-icon icon-base ti tabler-plus",
+      "url": "/donate-now",
+      "slug": "donate-now",
+      "target": "_blank"
+    },
+    {
+      "name": "Help & Support",
+      "icon": "menu-icon icon-base ti tabler-help",
+      "url": "/contact",
+      "slug": "contact",
+      "target": "_blank"
+    }
+  ]
+}
